@@ -1,0 +1,201 @@
+CustomerID,Age,Gender,AnnualIncome_USD,SpendingScore_1to100,PurchaseFrequency_PerYear,PreferredCategory
+CUST_0001,56,Male,93666,66,12,Clothing
+CUST_0002,69,Female,105067,99,13,Home & Kitchen
+CUST_0003,46,Female,138937,86,2,Home & Kitchen
+CUST_0004,32,Female,87215,14,27,Beauty
+CUST_0005,60,Male,89042,97,19,Beauty
+CUST_0006,25,Male,33284,60,19,Groceries
+CUST_0007,38,Male,92789,26,4,Groceries
+CUST_0008,56,Male,104664,34,4,Clothing
+CUST_0009,36,Female,113468,95,26,Clothing
+CUST_0010,40,Male,81389,90,11,Electronics
+CUST_0011,28,Male,29435,43,27,Groceries
+CUST_0012,28,Male,74340,60,5,Home & Kitchen
+CUST_0013,41,Male,64078,37,20,Groceries
+CUST_0014,53,Female,98832,87,11,Home & Kitchen
+CUST_0015,57,Female,71293,54,10,Beauty
+CUST_0016,41,Male,115981,98,8,Groceries
+CUST_0017,20,Female,98781,22,6,Beauty
+CUST_0018,39,Male,80403,84,6,Clothing
+CUST_0019,19,Female,49124,72,8,Clothing
+CUST_0020,41,Male,115435,91,23,Electronics
+CUST_0021,61,Male,63919,55,15,Groceries
+CUST_0022,47,Male,128761,80,26,Beauty
+CUST_0023,55,Female,55247,71,14,Home & Kitchen
+CUST_0024,19,Female,114758,78,11,Clothing
+CUST_0025,38,Female,111747,27,12,Clothing
+CUST_0026,50,Male,82752,73,26,Home & Kitchen
+CUST_0027,29,Female,76573,35,13,Beauty
+CUST_0028,39,Female,79101,37,8,Beauty
+CUST_0029,61,Male,122756,34,18,Groceries
+CUST_0030,42,Male,46646,44,25,Groceries
+CUST_0031,66,Male,124185,17,1,Electronics
+CUST_0032,44,Female,43049,58,15,Clothing
+CUST_0033,59,Female,99605,17,8,Groceries
+CUST_0034,45,Female,118116,95,28,Beauty
+CUST_0035,33,Male,117379,87,11,Home & Kitchen
+CUST_0036,32,Female,88385,95,12,Beauty
+CUST_0037,64,Female,60158,51,12,Clothing
+CUST_0038,68,Male,85417,79,4,Beauty
+CUST_0039,61,Female,43289,63,16,Electronics
+CUST_0040,69,Female,130226,94,4,Clothing
+CUST_0041,20,Female,120793,27,5,Home & Kitchen
+CUST_0042,54,Male,29823,9,24,Electronics
+CUST_0043,68,Male,80160,11,5,Clothing
+CUST_0044,24,Female,61975,64,8,Home & Kitchen
+CUST_0045,38,Female,29540,64,10,Electronics
+CUST_0046,26,Male,36364,37,17,Electronics
+CUST_0047,56,Male,24611,77,28,Clothing
+CUST_0048,35,Female,47663,45,26,Groceries
+CUST_0049,21,Male,71991,59,9,Electronics
+CUST_0050,42,Female,77679,61,22,Electronics
+CUST_0051,31,Female,124182,92,19,Home & Kitchen
+CUST_0052,67,Female,50977,69,29,Beauty
+CUST_0053,26,Female,114704,80,14,Clothing
+CUST_0054,43,Male,69115,40,8,Clothing
+CUST_0055,19,Female,111007,14,9,Groceries
+CUST_0056,37,Female,108223,15,22,Groceries
+CUST_0057,45,Male,80890,32,11,Clothing
+CUST_0058,64,Male,86387,14,23,Groceries
+CUST_0059,24,Female,38071,78,1,Home & Kitchen
+CUST_0060,61,Female,79275,48,14,Clothing
+CUST_0061,25,Male,92369,60,5,Groceries
+CUST_0062,64,Female,31938,72,21,Clothing
+CUST_0063,52,Female,55195,35,26,Beauty
+CUST_0064,31,Female,111680,11,14,Electronics
+CUST_0065,34,Female,24000,12,4,Clothing
+CUST_0066,53,Male,90588,93,22,Electronics
+CUST_0067,67,Male,121042,62,23,Groceries
+CUST_0068,57,Female,113610,71,25,Electronics
+CUST_0069,21,Female,123691,21,1,Clothing
+CUST_0070,19,Female,126306,89,22,Beauty
+CUST_0071,23,Male,117856,26,23,Groceries
+CUST_0072,59,Female,58304,57,19,Clothing
+CUST_0073,21,Female,131783,30,8,Groceries
+CUST_0074,46,Female,89449,20,15,Home & Kitchen
+CUST_0075,35,Female,102986,97,21,Electronics
+CUST_0076,43,Female,109643,11,15,Home & Kitchen
+CUST_0077,61,Female,40764,68,9,Clothing
+CUST_0078,51,Male,128940,24,21,Beauty
+CUST_0079,27,Female,106027,93,9,Groceries
+CUST_0080,53,Female,58494,72,10,Electronics
+CUST_0081,31,Male,23373,19,20,Groceries
+CUST_0082,48,Male,32161,21,25,Clothing
+CUST_0083,65,Female,117532,13,21,Groceries
+CUST_0084,32,Male,112658,76,26,Electronics
+CUST_0085,25,Female,120386,79,9,Clothing
+CUST_0086,31,Male,47350,68,3,Groceries
+CUST_0087,40,Male,113008,11,20,Beauty
+CUST_0088,57,Female,114297,70,25,Clothing
+CUST_0089,38,Male,45351,57,26,Clothing
+CUST_0090,33,Male,108668,90,11,Beauty
+CUST_0091,62,Female,134585,75,6,Home & Kitchen
+CUST_0092,35,Female,35305,44,2,Electronics
+CUST_0093,64,Male,95353,34,7,Home & Kitchen
+CUST_0094,41,Female,96797,12,18,Groceries
+CUST_0095,43,Female,85953,91,27,Beauty
+CUST_0096,42,Female,77458,53,2,Home & Kitchen
+CUST_0097,62,Male,127112,27,27,Clothing
+CUST_0098,58,Female,40358,56,17,Groceries
+CUST_0099,46,Female,23267,5,11,Groceries
+CUST_0100,32,Female,102745,71,27,Home & Kitchen
+CUST_0101,62,Female,109588,93,12,Home & Kitchen
+CUST_0102,18,Male,58513,60,27,Beauty
+CUST_0103,42,Male,46092,43,19,Electronics
+CUST_0104,24,Female,31338,26,22,Home & Kitchen
+CUST_0105,26,Female,20412,34,24,Home & Kitchen
+CUST_0106,41,Female,27543,21,25,Clothing
+CUST_0107,18,Male,125891,60,7,Groceries
+CUST_0108,61,Female,53496,69,20,Electronics
+CUST_0109,25,Female,80692,74,6,Clothing
+CUST_0110,41,Female,109084,81,21,Beauty
+CUST_0111,28,Male,112920,87,24,Beauty
+CUST_0112,68,Female,64425,58,1,Home & Kitchen
+CUST_0113,34,Female,58756,60,17,Home & Kitchen
+CUST_0114,25,Male,38888,11,29,Beauty
+CUST_0115,52,Female,55735,57,11,Home & Kitchen
+CUST_0116,52,Female,67295,52,22,Electronics
+CUST_0117,50,Female,137474,94,26,Home & Kitchen
+CUST_0118,22,Male,134352,84,28,Groceries
+CUST_0119,59,Female,103042,37,18,Home & Kitchen
+CUST_0120,56,Female,105999,76,21,Clothing
+CUST_0121,58,Female,37955,30,17,Electronics
+CUST_0122,45,Male,57841,59,7,Clothing
+CUST_0123,24,Male,90640,29,17,Clothing
+CUST_0124,26,Male,85510,69,20,Groceries
+CUST_0125,25,Male,54911,52,9,Electronics
+CUST_0126,29,Female,79031,56,17,Electronics
+CUST_0127,51,Male,108726,67,20,Electronics
+CUST_0128,50,Male,27357,23,22,Electronics
+CUST_0129,65,Female,52479,71,22,Electronics
+CUST_0130,40,Female,81476,85,28,Groceries
+CUST_0131,41,Male,64811,40,29,Home & Kitchen
+CUST_0132,54,Male,56208,67,8,Clothing
+CUST_0133,52,Female,40150,55,17,Electronics
+CUST_0134,61,Male,91180,63,7,Home & Kitchen
+CUST_0135,57,Male,63286,64,1,Home & Kitchen
+CUST_0136,39,Male,132856,68,13,Clothing
+CUST_0137,44,Male,88450,90,23,Groceries
+CUST_0138,52,Female,41352,70,19,Beauty
+CUST_0139,18,Male,75069,40,27,Beauty
+CUST_0140,52,Female,131888,87,24,Home & Kitchen
+CUST_0141,54,Female,130448,24,19,Clothing
+CUST_0142,64,Male,34397,89,29,Beauty
+CUST_0143,31,Male,61555,36,17,Home & Kitchen
+CUST_0144,20,Male,66959,42,13,Groceries
+CUST_0145,18,Female,20728,9,29,Beauty
+CUST_0146,22,Male,70517,38,16,Home & Kitchen
+CUST_0147,43,Male,139180,92,8,Home & Kitchen
+CUST_0148,31,Female,86234,21,19,Electronics
+CUST_0149,56,Male,59954,60,18,Groceries
+CUST_0150,44,Male,67280,72,1,Electronics
+CUST_0151,26,Male,99459,70,14,Clothing
+CUST_0152,32,Male,36779,72,19,Electronics
+CUST_0153,32,Female,83932,92,15,Electronics
+CUST_0154,43,Male,92936,69,18,Beauty
+CUST_0155,59,Female,44466,44,2,Home & Kitchen
+CUST_0156,30,Male,56939,47,22,Groceries
+CUST_0157,68,Female,89896,29,28,Electronics
+CUST_0158,49,Male,55270,71,17,Groceries
+CUST_0159,56,Male,79163,43,18,Electronics
+CUST_0160,66,Female,102637,83,6,Clothing
+CUST_0161,69,Female,71934,69,19,Electronics
+CUST_0162,49,Female,84895,64,4,Beauty
+CUST_0163,21,Male,52307,48,1,Home & Kitchen
+CUST_0164,47,Male,74098,45,8,Clothing
+CUST_0165,54,Male,80921,21,29,Electronics
+CUST_0166,40,Female,25486,5,23,Groceries
+CUST_0167,56,Male,28335,81,7,Clothing
+CUST_0168,62,Female,106900,88,3,Clothing
+CUST_0169,32,Male,122795,96,10,Electronics
+CUST_0170,60,Female,109112,89,10,Clothing
+CUST_0171,46,Female,117203,14,19,Groceries
+CUST_0172,53,Female,31130,73,14,Clothing
+CUST_0173,30,Male,107508,63,2,Groceries
+CUST_0174,49,Male,125955,84,28,Electronics
+CUST_0175,24,Female,138324,17,1,Home & Kitchen
+CUST_0176,68,Male,80566,73,23,Clothing
+CUST_0177,39,Male,86703,38,23,Home & Kitchen
+CUST_0178,45,Female,47192,57,28,Groceries
+CUST_0179,19,Female,21062,37,18,Clothing
+CUST_0180,59,Male,104076,92,7,Beauty
+CUST_0181,62,Male,109780,61,29,Home & Kitchen
+CUST_0182,23,Male,41545,74,8,Clothing
+CUST_0183,45,Female,41689,73,1,Home & Kitchen
+CUST_0184,45,Male,31174,10,25,Clothing
+CUST_0185,61,Male,108461,67,23,Electronics
+CUST_0186,61,Male,123033,29,3,Home & Kitchen
+CUST_0187,37,Male,29348,88,24,Beauty
+CUST_0188,47,Female,43714,64,23,Beauty
+CUST_0189,28,Male,58102,70,27,Groceries
+CUST_0190,45,Female,94460,34,29,Clothing
+CUST_0191,42,Male,122634,96,8,Home & Kitchen
+CUST_0192,56,Male,109930,10,22,Groceries
+CUST_0193,50,Male,26801,26,25,Home & Kitchen
+CUST_0194,18,Male,123150,14,15,Clothing
+CUST_0195,44,Female,92267,10,5,Beauty
+CUST_0196,69,Female,68136,47,3,Electronics
+CUST_0197,30,Female,43625,70,19,Beauty
+CUST_0198,58,Female,102873,74,1,Groceries
+CUST_0199,20,Male,120843,14,28,Electronics
+CUST_0200,56,Female,92592,63,15,Groceries
